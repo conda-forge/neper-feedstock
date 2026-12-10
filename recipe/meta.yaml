@@ -10,7 +10,7 @@ source:
   sha256: af52494ea343df596f99303a8ebf1f2aef8acf63c00b2c7c90afccdcb7e80807
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
 
 requirements:
